@@ -4,6 +4,10 @@ import { defineConfig } from "vite"
 
 // 本地联调默认关闭；凭据仅为 FastAPI 确定性演示的两个测试身份。
 const demoPort = process.env.NOVAKIT_DEV_AGUI_PORT
+const workbenchPort = process.env.NOVAKIT_WORKBENCH_PORT
+if (workbenchPort && (!/^\d{2,5}$/.test(workbenchPort) || Number(workbenchPort) > 65535 || Number(workbenchPort) < 1)) {
+  throw new Error("NOVAKIT_WORKBENCH_PORT must be a local TCP port")
+}
 const demoAccount = process.env.NOVAKIT_LOCAL_DEMO_ACCOUNT
 if (demoPort && (!/^\d{2,5}$/.test(demoPort) || Number(demoPort) > 65535)) {
   throw new Error("NOVAKIT_DEV_AGUI_PORT must be a local TCP port")
@@ -25,6 +29,7 @@ export default defineConfig({
     rolldownOptions: {
       input: {
         main: fileURLToPath(new URL("./index.html", import.meta.url)),
+        workbench: fileURLToPath(new URL("./workbench/index.html", import.meta.url)),
         components: fileURLToPath(new URL("./components/index.html", import.meta.url)),
       },
     },
@@ -32,6 +37,12 @@ export default defineConfig({
   optimizeDeps: { exclude: ["@openuidev/react-lang"] },
   server: {
     proxy: {
+      ...(workbenchPort ? {
+        "/workbench-api": {
+          target: `http://127.0.0.1:${workbenchPort}`,
+          changeOrigin: true,
+        },
+      } : {}),
       // 浏览器直连本地模型服务会被 CORS 拦住（预检 OPTIONS 返回 405）。
       // 这里让 dev server 代理一层：同源请求 → Vite → 后端，浏览器就看不到跨域了。
       "/llm": {

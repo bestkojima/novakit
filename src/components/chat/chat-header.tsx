@@ -1,4 +1,5 @@
 import {
+  Briefcase,
   Menu,
   Moon,
   PanelLeftClose,
@@ -85,6 +86,14 @@ export function ChatHeader({
       </div>
 
       <div className="flex shrink-0 items-center gap-1">
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <Button asChild variant="ghost" size="icon-sm" className="text-muted-foreground">
+              <a href="/workbench/" aria-label="打开任务工作台"><Briefcase /></a>
+            </Button>
+          </TooltipTrigger>
+          <TooltipContent>任务工作台</TooltipContent>
+        </Tooltip>
         {onToggleBoard && <Button variant="outline" size="sm" onClick={onToggleBoard} aria-expanded={showBoard}>
           {showBoard ? "收起互动板" : "并排练习"}
         </Button>}

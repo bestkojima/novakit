@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from "react"
 
+import { WorkbenchElementsGallery } from "@/components/workbench-elements-gallery"
 import { Composer } from "@/components/chat/composer"
 import { MessageBubble } from "@/components/chat/message-bubble"
 import { OpenuiLesson } from "@/components/generative/openui-lesson"
@@ -62,7 +63,7 @@ export function ComponentGallery() {
               <h1 className="text-3xl font-semibold tracking-tight">NovaKit 组件展示</h1>
               <p className="text-sm text-muted-foreground">复用实际聊天组件。全是本地示例，不请求模型，不读写会话或记忆。</p>
               <nav aria-label="组件目录" className="flex flex-wrap gap-4 text-sm [&_a]:underline">
-                <a href="#base">基础组件</a><a href="#chat">聊天组件</a><a href="#lesson">OpenUI 教学卡</a>
+                <a href="#base">基础组件</a><a href="#chat">聊天组件</a><a href="#ai-elements">AI Elements</a><a href="#lesson">OpenUI 教学卡</a>
               </nav>
             </header>
 
@@ -90,6 +91,12 @@ export function ComponentGallery() {
                 <Button size="sm" variant="ghost" onClick={() => {setDraft(""); setEcho(""); setBusy(false); setTool("done"); setModel(DEFAULT_MODEL_ID); setEffort(DEFAULT_REASONING_EFFORT)}}>重置聊天示例</Button>
               </div>
               <MessageBubble message={message} />
+            </Example>
+
+            <Example id="ai-elements" title="AI Elements 工作台组件"
+              summary="与任务工作台共用消息、工具活动及输入骨架。可切换长消息、工具失败、发送恢复和窄版示例；不会请求后端。"
+              code={"<AiTextMessage role=\"assistant\" text={text} activity={<AiToolActivity items={tools} />} />\n<AiPromptInput actions={actions}>{input}</AiPromptInput>"}>
+              <WorkbenchElementsGallery />
             </Example>
 
             <Example id="lesson" title="OpenUI 教学卡" summary="用真实 OpenUI 渲染器试做一次函数，或检查参数越界时的降级。"

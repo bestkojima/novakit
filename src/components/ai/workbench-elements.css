@@ -1,0 +1,47 @@
+.nova-ai-message { align-items: flex-start; gap: 9px; }
+.nova-ai-message .nova-ai-message-body { gap: 0; padding-top: 2px; }
+.nova-ai-message[data-ai-role="user"] .nova-ai-message-body { padding-top: 0; }
+.nova-ai-message .nova-ai-message-avatar {
+  display: grid; width: 26px; height: 26px; min-width: 26px; place-items: center; align-self: flex-start;
+  border-radius: 8px; color: var(--wb-accent, hsl(var(--accent-foreground)));
+  background: var(--wb-accent-bg, hsl(var(--accent))); font-size: 12px; font-weight: 750;
+}
+.nova-ai-message .nova-ai-message-author {
+  padding: 0; margin-bottom: 4px; color: var(--wb-text, hsl(var(--foreground))); font-size: 13px; font-weight: 700;
+}
+.nova-ai-message .nova-ai-user-bubble { max-width: min(85%, 570px); gap: 0; }
+.nova-ai-message .nova-ai-user-copy {
+  margin: 0; border: 1px solid var(--wb-border, hsl(var(--border))); border-radius: 12px 12px 5px 12px;
+  padding: 8px 12px; background: var(--wb-secondary, hsl(var(--muted))); color: var(--wb-text, hsl(var(--foreground)));
+  overflow-wrap: anywhere; white-space: pre-wrap;
+}
+.nova-ai-assistant-copy { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; line-height: 1.7; }
+.nova-ai-tool-trace { margin: 5px 0 10px; }
+.nova-ai-tool-trace .nova-ai-tool-toggle {
+  gap: 6px; width: fit-content; max-width: 100%; padding: 5px 7px;
+  border: 1px solid var(--wb-border, hsl(var(--border))); border-radius: 6px;
+}
+.nova-ai-tool-trace .nova-ai-tool-toggle:hover, .nova-ai-tool-trace .nova-ai-tool-toggle[data-state="open"] {
+  color: var(--wb-text, hsl(var(--foreground))); background: var(--wb-panel, hsl(var(--muted)));
+}
+.nova-ai-tool-trace .nova-ai-tool-trigger-line, .nova-ai-tool-trace .nova-ai-tool-row {
+  gap: 6px; font-size: 12px; color: var(--wb-muted, hsl(var(--muted-foreground)));
+}
+.nova-ai-tool-trace .nova-ai-tool-count {
+  min-width: 15px; text-align: center; border-radius: 999px; background: var(--wb-secondary, hsl(var(--muted)));
+}
+.nova-ai-tool-trace .nova-ai-tool-details {
+  margin: 4px 0 0 8px; padding: 4px 0 3px 10px;
+  border-color: var(--wb-border, hsl(var(--border)));
+}
+.nova-ai-tool-trace .nova-ai-tool-details ul { display: grid; min-width: 0; gap: 6px; }
+.nova-ai-tool-trace .nova-ai-tool-row { align-items: flex-start; }
+.nova-ai-tool-trace .nova-ai-tool-row [data-slot="trace-title"] { display: block; font-weight: 600; white-space: normal; }
+.nova-ai-tool-copy { min-width: 0; overflow-wrap: anywhere; }
+.nova-ai-tool-copy small { display: block; margin-top: 2px; overflow-wrap: anywhere; font-size: 11px; }
+.nova-ai-tool-trace .nova-ai-tool-state { color: var(--wb-green, #4e9a72); }
+.nova-ai-tool-trace .nova-ai-tool-state[data-tool-status="failed"] { color: var(--wb-error, hsl(var(--destructive))); }
+.nova-ai-prompt-input {
+  height: auto; flex-direction: column; align-items: stretch;
+}
+.nova-ai-prompt-input .nova-ai-prompt-actions { min-width: 0; justify-content: space-between; }

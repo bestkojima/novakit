@@ -12,6 +12,10 @@
 
 换模型只动协议层，换协议只动描述层，加组件只改一条清单。
 
+## 任务工作台
+
+新版工作台 `/workbench/` 以「项目 → 任务 → 运行 → 成果 → 审阅」为主线。原聊天 `/` 和组件展台 `/components/` 保留。参见[项目文档总入口](docs/PROJECT-INDEX.md)、[本地启动与 API](docs/WORKBENCH.md)、[界面截图与状态机](docs/WORKBENCH-STATE-MACHINES.md)。
+
 ## 快速开始
 
 ```bash

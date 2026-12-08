@@ -1,0 +1,46 @@
+/* The composer responds to the centre column, including sidebar toggles. */
+.wb-chat-composer { container: wb-chat-composer / inline-size; }
+.wb-composer-controls {
+  display: flex; align-items: center; min-width: 0; gap: 6px;
+  position: relative;
+}
+.wb-composer-model { overflow-wrap: anywhere; }
+.wb-chat-composer .wb-composer-toolbar .wb-composer-more,
+.wb-chat-composer .wb-composer-toolbar .wb-composer-mode-action {
+  background: transparent; color: var(--wb-text);
+}
+.wb-chat-composer .wb-composer-toolbar .wb-composer-more:hover,
+.wb-chat-composer .wb-composer-toolbar .wb-composer-mode-action:hover {
+  background: var(--wb-accent-bg); color: var(--wb-text);
+}
+.wb-composer-actions { display: none; min-width: 0; }
+.wb-composer-controls[data-expanded="true"] .wb-composer-actions {
+  display: flex; flex-direction: column; align-items: stretch; gap: 3px;
+  position: absolute; z-index: 5; left: 0; bottom: calc(100% + 6px);
+  min-width: 153px; padding: 4px;
+  border: 1px solid var(--wb-border); border-radius: 8px;
+  background: var(--wb-canvas); box-shadow: 0 5px 18px #2123381a;
+}
+.wb-composer-actions .wb-composer-mode-action { justify-content: flex-start; }
+.wb-composer-shortcut { white-space: nowrap; padding: 3px 9px; }
+@container wb-chat-composer (min-width: 704px) {
+  .wb-composer-controls { gap: 8px; }
+  .wb-chat-composer .wb-composer-toolbar .wb-composer-more { display: none; }
+  .wb-composer-controls .wb-composer-actions,
+  .wb-composer-controls[data-expanded="true"] .wb-composer-actions {
+    display: flex; flex-direction: row; align-items: center; gap: 2px;
+    position: static; min-width: 0; padding: 0;
+    border: none; background: transparent; box-shadow: none;
+  }
+}
+/* Shell sizes the form; the shadcn Input Group supplies the actual prompt surface. */
+.wb-chat-composer.wb-composer { border: 0; box-shadow: none; }
+.wb-chat-composer .wb-chat-prompt-group {
+  border: 1px solid #d4d6e3; border-radius: 12px; box-shadow: 0 3px 6px #27254c07;
+  background: var(--wb-canvas); transition: border-color .16s ease, box-shadow .16s ease;
+}
+.wb-chat-composer .wb-chat-prompt-group:focus-within {
+  border-color: var(--wb-accent); box-shadow: 0 0 0 1px var(--wb-accent-bg);
+}
+.wb-chat-composer .nova-ai-prompt-actions { padding: 6px 8px; font-size: 11px; font-weight: inherit; }
+.wb-chat-send { flex: 0 0 auto; height: 32px; }
