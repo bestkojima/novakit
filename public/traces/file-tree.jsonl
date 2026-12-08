@@ -1,0 +1,11 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_file-tree"}
+{"seq":2,"timestamp":1767225600040,"type":"CUSTOM","name":"file-tree","value":{"type":"file-tree","files":[{"path":"src/App.tsx","status":"modified"},{"path":"src/lib/ai-types.ts","status":"added"},{"path":"src/lib/ai-scenarios.ts","status":"added"},{"path":"src/components/ai/ai-elements.tsx","status":"added"},{"path":"src/components/chat/data.ts","status":"modified"}]}}
+{"seq":3,"timestamp":1767225600080,"type":"TEXT_MESSAGE_START","messageId":"msg_file-tree","role":"assistant"}
+{"seq":4,"timestamp":1767225600120,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_file-tree","delta":"File Tree 用 "}
+{"seq":5,"timestamp":1767225600160,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_file-tree","delta":"added / modi"}
+{"seq":6,"timestamp":1767225600200,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_file-tree","delta":"fied / delet"}
+{"seq":7,"timestamp":1767225600240,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_file-tree","delta":"ed 三种状态表达改动范"}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_file-tree","delta":"围。默认只展示本次任务涉"}
+{"seq":9,"timestamp":1767225600320,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_file-tree","delta":"及的文件。"}
+{"seq":10,"timestamp":1767225600360,"type":"TEXT_MESSAGE_END","messageId":"msg_file-tree"}
+{"seq":11,"timestamp":1767225600400,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_file-tree"}

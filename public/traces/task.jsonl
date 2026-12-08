@@ -1,0 +1,14 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_task"}
+{"seq":2,"timestamp":1767225600040,"type":"STATE_SNAPSHOT","snapshot":{"task:0":{"type":"task","items":[{"title":"安装 shadcn 基础组件","status":"pending"},{"title":"生成 Mock 回复","status":"pending"},{"title":"接真实 SSE","status":"pending"},{"title":"补错误态","status":"pending"}]}}}
+{"seq":3,"timestamp":1767225600080,"type":"STATE_DELTA","delta":[{"op":"replace","path":"/task:0/items/0/status","value":"running"}]}
+{"seq":4,"timestamp":1767225600120,"type":"STATE_DELTA","delta":[{"op":"replace","path":"/task:0/items/0/status","value":"done"}]}
+{"seq":5,"timestamp":1767225600160,"type":"STATE_DELTA","delta":[{"op":"replace","path":"/task:0/items/1/status","value":"running"}]}
+{"seq":6,"timestamp":1767225600200,"type":"STATE_DELTA","delta":[{"op":"replace","path":"/task:0/items/1/status","value":"done"}]}
+{"seq":7,"timestamp":1767225600240,"type":"STATE_DELTA","delta":[{"op":"replace","path":"/task:0/items/2/status","value":"running"}]}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_START","messageId":"msg_task","role":"assistant"}
+{"seq":9,"timestamp":1767225600320,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_task","delta":"Task 记录实际执行顺"}
+{"seq":10,"timestamp":1767225600360,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_task","delta":"序，适合放在回复末尾做过"}
+{"seq":11,"timestamp":1767225600400,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_task","delta":"程回放；Plan 则是执"}
+{"seq":12,"timestamp":1767225600440,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_task","delta":"行前的路线图。"}
+{"seq":13,"timestamp":1767225600480,"type":"TEXT_MESSAGE_END","messageId":"msg_task"}
+{"seq":14,"timestamp":1767225600520,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_task"}

@@ -1,0 +1,12 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_chat"}
+{"seq":2,"timestamp":1767225600040,"type":"TEXT_MESSAGE_START","messageId":"msg_chat","role":"assistant"}
+{"seq":3,"timestamp":1767225600080,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_chat","delta":"Chat 的关键是 sc"}
+{"seq":4,"timestamp":1767225600120,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_chat","delta":"rollAnchor +"}
+{"seq":5,"timestamp":1767225600160,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_chat","delta":" autoScroll："}
+{"seq":6,"timestamp":1767225600200,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_chat","delta":"用户消息锚定位置，流式内"}
+{"seq":7,"timestamp":1767225600240,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_chat","delta":"容只在用户停留在实时边缘"}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_chat","delta":"时跟随。如果你要接真实后"}
+{"seq":9,"timestamp":1767225600320,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_chat","delta":"端，保持 message"}
+{"seq":10,"timestamp":1767225600360,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_chat","delta":"Id 稳定即可。"}
+{"seq":11,"timestamp":1767225600400,"type":"TEXT_MESSAGE_END","messageId":"msg_chat"}
+{"seq":12,"timestamp":1767225600440,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_chat"}

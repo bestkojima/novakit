@@ -1,0 +1,10 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_confirmation"}
+{"seq":2,"timestamp":1767225600040,"type":"CUSTOM","name":"confirmation","value":{"type":"confirmation","title":"需要确认删除操作","description":"这个操作会移除 3 个旧组件文件，并把引用迁移到新的 AI Elements。","command":"rm -rf src/components/legacy-chat"}}
+{"seq":3,"timestamp":1767225600080,"type":"TEXT_MESSAGE_START","messageId":"msg_confirmation","role":"assistant"}
+{"seq":4,"timestamp":1767225600120,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_confirmation","delta":"Confirmation"}
+{"seq":5,"timestamp":1767225600160,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_confirmation","delta":" 是 human-in-"}
+{"seq":6,"timestamp":1767225600200,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_confirmation","delta":"the-loop 的关键"}
+{"seq":7,"timestamp":1767225600240,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_confirmation","delta":"。确认前不要执行，拒绝后"}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_confirmation","delta":"要给出替代路径。"}
+{"seq":9,"timestamp":1767225600320,"type":"TEXT_MESSAGE_END","messageId":"msg_confirmation"}
+{"seq":10,"timestamp":1767225600360,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_confirmation"}

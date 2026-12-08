@@ -1,0 +1,9 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_test-results"}
+{"seq":2,"timestamp":1767225600040,"type":"CUSTOM","name":"test-results","value":{"type":"test-results","tests":[{"name":"chat/streams tokens","status":"passed"},{"name":"composer/enter sends","status":"passed"},{"name":"message/renders parts","status":"failed"},{"name":"drawer/opens on demand","status":"passed"}]}}
+{"seq":3,"timestamp":1767225600080,"type":"TEXT_MESSAGE_START","messageId":"msg_test-results","role":"assistant"}
+{"seq":4,"timestamp":1767225600120,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_test-results","delta":"Test Results"}
+{"seq":5,"timestamp":1767225600160,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_test-results","delta":" 先给汇总，再列失败项。"}
+{"seq":6,"timestamp":1767225600200,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_test-results","delta":"失败项带上错误摘要和重跑"}
+{"seq":7,"timestamp":1767225600240,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_test-results","delta":"入口，通过项可以收起。"}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_END","messageId":"msg_test-results"}
+{"seq":9,"timestamp":1767225600320,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_test-results"}

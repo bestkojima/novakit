@@ -1,0 +1,9 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_checkpoint"}
+{"seq":2,"timestamp":1767225600040,"type":"CUSTOM","name":"checkpoint","value":{"type":"checkpoint","title":"21 个场景接入完成","description":"所有 AI Elements 组件已挂载，Mock Provider 已能按场景回复。","time":"10:18"}}
+{"seq":3,"timestamp":1767225600080,"type":"TEXT_MESSAGE_START","messageId":"msg_checkpoint","role":"assistant"}
+{"seq":4,"timestamp":1767225600120,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_checkpoint","delta":"Checkpoint 保"}
+{"seq":5,"timestamp":1767225600160,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_checkpoint","delta":"存的是可恢复状态：消息、"}
+{"seq":6,"timestamp":1767225600200,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_checkpoint","delta":"文件、工具结果。回退前要"}
+{"seq":7,"timestamp":1767225600240,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_checkpoint","delta":"提示会丢失哪些后续改动。"}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_END","messageId":"msg_checkpoint"}
+{"seq":9,"timestamp":1767225600320,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_checkpoint"}

@@ -1,0 +1,16 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_reasoning"}
+{"seq":2,"timestamp":1767225600040,"type":"REASONING_START","messageId":"reasoning_msg_reasoning_0"}
+{"seq":3,"timestamp":1767225600080,"type":"REASONING_MESSAGE_START","messageId":"reasoning_msg_reasoning_0","role":"reasoning"}
+{"seq":4,"timestamp":1767225600120,"type":"REASONING_MESSAGE_CONTENT","messageId":"reasoning_msg_reasoning_0","delta":"我先检查三栏布局在不同宽度下的最小可用空间，再看"}
+{"seq":5,"timestamp":1767225600160,"type":"REASONING_MESSAGE_CONTENT","messageId":"reasoning_msg_reasoning_0","delta":"流式输出时滚动锚点会不会被顶走，最后确认停止生成"}
+{"seq":6,"timestamp":1767225600200,"type":"REASONING_MESSAGE_CONTENT","messageId":"reasoning_msg_reasoning_0","delta":"和错误态是否有明确的下一步。"}
+{"seq":7,"timestamp":1767225600240,"type":"REASONING_MESSAGE_END","messageId":"reasoning_msg_reasoning_0"}
+{"seq":8,"timestamp":1767225600280,"type":"REASONING_END","messageId":"reasoning_msg_reasoning_0"}
+{"seq":9,"timestamp":1767225600320,"type":"TEXT_MESSAGE_START","messageId":"msg_reasoning","role":"assistant"}
+{"seq":10,"timestamp":1767225600360,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_reasoning","delta":"Reasoning 适合"}
+{"seq":11,"timestamp":1767225600400,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_reasoning","delta":"展示「为什么这样判断」，"}
+{"seq":12,"timestamp":1767225600440,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_reasoning","delta":"默认折叠，流式时展开，结"}
+{"seq":13,"timestamp":1767225600480,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_reasoning","delta":"束后显示耗时。不要把完整"}
+{"seq":14,"timestamp":1767225600520,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_reasoning","delta":"思维链当成正文。"}
+{"seq":15,"timestamp":1767225600560,"type":"TEXT_MESSAGE_END","messageId":"msg_reasoning"}
+{"seq":16,"timestamp":1767225600600,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_reasoning"}

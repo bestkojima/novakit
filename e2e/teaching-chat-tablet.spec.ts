@@ -1,0 +1,42 @@
+import { expect, test } from "@playwright/test"
+
+test.use({ hasTouch: true, isMobile: true })
+
+test("触屏平板竖屏到横屏：对话、答题和独立工作板", async ({ page }) => {
+  await page.setViewportSize({ width: 820, height: 1180 })
+  await page.goto("/")
+  await expect(page.getByTestId("tablet-shell")).toBeVisible()
+  await expect(page.getByRole("button", {name:"打开会话列表"})).toBeVisible()
+  await expect(page.getByRole("button", {name:"并排练习"})).toHaveCount(0)
+  const input = page.getByLabel("消息输入框")
+  await expect(input).toBeInViewport()
+  const dir = process.env.TEACHING_UI_SCREENSHOTS
+  if (dir) await page.screenshot({path: `${dir}/平板竖屏.png`})
+  await page.getByRole("button", {name:"用交互图讲讲一次函数"}).tap()
+  const ink = page.getByRole("region", {name:"一次函数：从两点还原直线"})
+  await expect(ink).toBeVisible()
+  await ink.getByRole("slider", {name:"斜率 k"}).press("ArrowRight")
+  await ink.getByRole("slider", {name:"截距 b"}).press("ArrowRight")
+  await ink.getByRole("button", {name:"检查答案"}).tap()
+  await expect(ink.getByRole("status")).toContainText("正确")
+
+  await page.setViewportSize({ width: 1180, height: 820 })
+  await expect(page.getByRole("button", {name:"并排练习"})).toBeVisible()
+  await expect(ink.getByRole("status")).toContainText("正确")
+  await page.getByRole("button", {name:"并排练习"}).tap()
+  const board = page.getByRole("complementary", {name:"互动练习工作板"})
+  await expect(board).toBeVisible()
+  await expect(board.getByText("在这块板上独立练习，不修改聊天里的作答。")).toBeVisible()
+  await expect(board.getByRole("slider", {name:"斜率 k"})).toHaveValue("1")
+  await expect(input).toBeInViewport()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(1180)
+  await expect(page.getByRole("button", {name:"发送消息"})).toBeVisible({timeout: 10000})
+  await ink.first().getByRole("heading").evaluate(el => el.scrollIntoView({block:"start"}))
+  if (dir) await page.screenshot({path: `${dir}/平板横屏.png`})
+  await input.fill("旋转时应保留这段草稿")
+
+  await page.setViewportSize({ width: 820, height: 1180 })
+  await expect(board).toBeHidden()
+  await expect(input).toHaveValue("旋转时应保留这段草稿")
+  await expect(ink.getByRole("status")).toContainText("正确")
+})

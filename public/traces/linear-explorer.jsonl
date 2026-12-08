@@ -1,0 +1,9 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_linear-explorer"}
+{"seq":2,"timestamp":1767225600040,"type":"CUSTOM","name":"novakit.openui","value":{"type":"openui","source":"root = LinearExplorer(\"一次函数：从两点还原直线\", 2, 1)"}}
+{"seq":3,"timestamp":1767225600080,"type":"TEXT_MESSAGE_START","messageId":"msg_linear-explorer","role":"assistant"}
+{"seq":4,"timestamp":1767225600120,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_linear-explorer","delta":"先观察 k 和 b 怎样"}
+{"seq":5,"timestamp":1767225600160,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_linear-explorer","delta":"改变直线，再根据两个已知"}
+{"seq":6,"timestamp":1767225600200,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_linear-explorer","delta":"点还原这条直线。拖动滑杆"}
+{"seq":7,"timestamp":1767225600240,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_linear-explorer","delta":"或用方向键微调。"}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_END","messageId":"msg_linear-explorer"}
+{"seq":9,"timestamp":1767225600320,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_linear-explorer"}

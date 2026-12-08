@@ -1,0 +1,14 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_tool"}
+{"seq":2,"timestamp":1767225600040,"type":"TOOL_CALL_START","toolCallId":"call_msg_tool_0","toolCallName":"runCommand","parentMessageId":"msg_tool"}
+{"seq":3,"timestamp":1767225600080,"type":"TOOL_CALL_ARGS","toolCallId":"call_msg_tool_0","delta":"\"pnpm exec tsc --noEmit\""}
+{"seq":4,"timestamp":1767225600120,"type":"TOOL_CALL_END","toolCallId":"call_msg_tool_0"}
+{"seq":5,"timestamp":1767225600160,"type":"TOOL_CALL_RESULT","messageId":"tool_call_msg_tool_0","toolCallId":"call_msg_tool_0","content":"✓ 0 errors\n✓ 2283 modules checked","role":"tool"}
+{"seq":6,"timestamp":1767225600200,"type":"CUSTOM","name":"tool.state","value":{"toolCallId":"call_msg_tool_0","state":"done"}}
+{"seq":7,"timestamp":1767225600240,"type":"TEXT_MESSAGE_START","messageId":"msg_tool","role":"assistant"}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_tool","delta":"Tool 需要展示三件事"}
+{"seq":9,"timestamp":1767225600320,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_tool","delta":"：调用了什么、传了什么参"}
+{"seq":10,"timestamp":1767225600360,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_tool","delta":"数、返回了什么。失败时保"}
+{"seq":11,"timestamp":1767225600400,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_tool","delta":"留 errorText，"}
+{"seq":12,"timestamp":1767225600440,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_tool","delta":"方便用户复制。"}
+{"seq":13,"timestamp":1767225600480,"type":"TEXT_MESSAGE_END","messageId":"msg_tool"}
+{"seq":14,"timestamp":1767225600520,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_tool"}

@@ -1,0 +1,9 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_inline-citation"}
+{"seq":2,"timestamp":1767225600040,"type":"CUSTOM","name":"inline-citation","value":{"type":"inline-citation","text":"AI Elements 现在是 shadcn/ui 官方的一部分，旧的 AI SDK Elements 会在 2026 年 11 月底弃用。","citations":[{"label":"1","source":"shadcn/ui AI Elements"},{"label":"2","source":"AI Elements 迁移说明"}]}}
+{"seq":3,"timestamp":1767225600080,"type":"TEXT_MESSAGE_START","messageId":"msg_inline-citation","role":"assistant"}
+{"seq":4,"timestamp":1767225600120,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_inline-citation","delta":"Inline Citat"}
+{"seq":5,"timestamp":1767225600160,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_inline-citation","delta":"ion 应该贴着它支持的"}
+{"seq":6,"timestamp":1767225600200,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_inline-citation","delta":"句子，不要把所有引用都堆"}
+{"seq":7,"timestamp":1767225600240,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_inline-citation","delta":"到文末。"}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_END","messageId":"msg_inline-citation"}
+{"seq":9,"timestamp":1767225600320,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_inline-citation"}

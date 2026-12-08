@@ -1,0 +1,10 @@
+{"seq":1,"timestamp":1767225600000,"type":"RUN_STARTED","threadId":"thread_scenarios","runId":"run_model-selector"}
+{"seq":2,"timestamp":1767225600040,"type":"CUSTOM","name":"model-selector","value":{"type":"model-selector","selected":"Nova 2.0","options":[{"name":"Nova 2.0","description":"平衡速度与质量"},{"name":"Nova 2.0 Mini","description":"轻量快速，适合短问答"},{"name":"Nova Reasoning","description":"更长的推理型回复"}]}}
+{"seq":3,"timestamp":1767225600080,"type":"TEXT_MESSAGE_START","messageId":"msg_model-selector","role":"assistant"}
+{"seq":4,"timestamp":1767225600120,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_model-selector","delta":"Model Select"}
+{"seq":5,"timestamp":1767225600160,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_model-selector","delta":"or 默认选平衡档，把推"}
+{"seq":6,"timestamp":1767225600200,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_model-selector","delta":"理型模型放在二级选项。切"}
+{"seq":7,"timestamp":1767225600240,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_model-selector","delta":"换模型时保留当前对话，不"}
+{"seq":8,"timestamp":1767225600280,"type":"TEXT_MESSAGE_CONTENT","messageId":"msg_model-selector","delta":"要清空上下文。"}
+{"seq":9,"timestamp":1767225600320,"type":"TEXT_MESSAGE_END","messageId":"msg_model-selector"}
+{"seq":10,"timestamp":1767225600360,"type":"RUN_FINISHED","threadId":"thread_scenarios","runId":"run_model-selector"}
